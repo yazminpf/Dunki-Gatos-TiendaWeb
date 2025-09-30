@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dunki Gatos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <img src="imagenes/Logo.svg" alt="logo Dunki Gatos" class="logo">
+    <nav>
+      <a href="#menu">Menú</a> <!-- Lleva a la sección de menú -->
+      <a href="contacto.html">Contacto</a> <!-- Nueva página -->
+      <a href="comprar.html">Comprar 🛒</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Dunki Gatos</h1>
+      <p class="subtitulo">Donde cada bocado es una aventura deliciosa</p>
+      <button class="btn rojo">Novedades del Menú</button>
+      <button class="btn azul">Reserva una mesa</button>
+    </div>
+
+    <div class="hero-right">
+      <img src="imagenes/tortabanner.png" alt="Donut" class="donut">
+      <img src="imagenes/batidobanner.png" alt="Batido" class="batido">
+    </div>
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="historia">
+    <img src="imagenes/bolsodunki.jpg" alt="bolsodunki">
+    <p>
+      Dunkigatos no es solo un restaurante, es una historia de pasión, sabor y dedicación. 
+      Nacimos del deseo de compartir nuestra cocina única, donde cada receta es un homenaje 
+      a los ingredientes frescos y a la creatividad culinaria.
+    </p>
+  </section>
+  <!-- NOVEDADES -->
+  <!-- MENÚ -->
+  <section id="menu" class="menu">
+    <h2>Menú</h2>
+    <div class="platos">
+      <div class="card">
+        <img src="imagenes/milhoja.png" alt="Milhoja">
+        <h3>Milhoja</h3>
+        <p>$ 7.000</p>
+        <div class="cantidad">
+          <button class="menos">-</button>
+          <span class="num">1</span>
+          <button class="mas">+</button>
+        </div>
+        <button class="btn-agregar" data-nombre="Milhoja" data-precio="7000">Comprar 🛒</button>
+      </div>
+
+      <div class="card">
+        <img src="imagenes/batido.png" alt="Batido">
+        <h3>Batido</h3>
+        <p>$ 10.000</p>
+        <div class="cantidad">
+          <button class="menos">-</button>
+          <span class="num">1</span>
+          <button class="mas">+</button>
+        </div>
+        <button class="btn-agregar" data-nombre="Batido" data-precio="10000">Comprar 🛒</button>
+      </div>
+
+      <div class="card">
+        <img src="imagenes/hamburguesa.png" alt="Hamburguesa">
+        <h3>Hamburguesa</h3>
+        <p>$ 27.000</p>
+        <div class="cantidad">
+          <button class="menos">-</button>
+          <span class="num">1</span>
+          <button class="mas">+</button>
+        </div>
+        <button class="btn-agregar" data-nombre="Hamburguesa" data-precio="27000">Comprar 🛒</button>
+      </div>
+
+      <div class="card">
+        <img src="imagenes/cocacola.jpg" alt="Coca Cola">
+        <h3>Coca Cola</h3>
+        <p>$ 5.000</p>
+        <div class="cantidad">
+          <button class="menos">-</button>
+          <span class="num">1</span>
+          <button class="mas">+</button>
+        </div>
+        <button class="btn-agregar" data-nombre="Coca cola" data-precio="5000">Comprar 🛒</button>
+      </div>
+
+      <div class="card">
+        <img src="imagenes/pesto.png" alt="Pasta Pesto">
+        <h3>Pasta Pesto</h3>
+        <p>$ 23.000</p>
+        <div class="cantidad">
+          <button class="menos">-</button>
+          <span class="num">1</span>
+          <button class="mas">+</button>
+        </div>
+        <button class="btn-agregar" data-nombre="Pasta Pesto" data-precio="23000">Comprar 🛒</button>
+      </div>
+
+      <div class="card">
+        <img src="imagenes/chorizo.png" alt="Chorizo Santarosano">
+        <h3>Chorizo Santarosano</h3>
+        <p>$ 10.000</p>
+        <div class="cantidad">
+          <button class="menos">-</button>
+          <span class="num">1</span>
+          <button class="mas">+</button>
+        </div>
+        <button class="btn-agregar" data-nombre="Chorizo Santarosano" data-precio="10000">Comprar 🛒</button>
+      </div>
+
+      <div class="card">
+        <img src="imagenes/papasfrancesa.png" alt="Papas Francesas">
+        <h3>Papas Francesas</h3>
+        <p>$ 7.000</p>
+        <div class="cantidad">
+          <button class="menos">-</button>
+          <span class="num">1</span>
+          <button class="mas">+</button>
+        </div>
+        <button class="btn-agregar" data-nombre="Papas Francesas" data-precio="7000">Comprar 🛒</button>
+      </div>
+
+      <div class="card">
+        <img src="imagenes/plato-principal.png" alt="Pollo Jardín">
+        <h3>Pollo Jardín</h3>
+        <p>$ 35.000</p>
+        <div class="cantidad">
+          <button class="menos">-</button>
+          <span class="num">1</span>
+          <button class="mas">+</button>
+        </div>
+        <button class="btn-agregar" data-nombre="Pollo Jardin" data-precio="35000">Comprar 🛒</button>
+      </div>
+    </div>
+  </section>
+
+<section class="testimonios">
+  <h2>Lo que dicen nuestros clientes</h2>
+  <div class="contenedor-testimonios">
+    <div class="tarjeta">
+      <p>⭐⭐⭐⭐⭐</p>
+      <p>"De los mejores restaurantes de carne en los que hemos estado. Totalmente recomendado."</p>
+      <h4>- Jorge Alberto Osorio</h4>
+    </div>
+
+    <div class="tarjeta">
+      <p>⭐⭐⭐⭐⭐</p>
+      <p>"Agradable experiencia, carne blanda y de buen sabor, buena presentación del plato y ambiente acogedor."</p>
+      <h4>- Juan José Arbeláez</h4>
+    </div>
+
+    <div class="tarjeta">
+      <p>⭐⭐⭐⭐</p>
+      <p>"Oportuna y buena atención. Carne en su punto, preparación excelente y ambiente agradable."</p>
+      <h4>- Piaf Fukushimi</h4>
+    </div>
+  </div>
+</section>
+
+
+    <!-- FOOTER -->
+  <footer class="footer">
+    <div>
+      <a href="index.html" target="_blank"><img src="imagenes/Logo.svg" alt="Dunki Gatos" class="footer-logo"></a>
+    </div>
+    <div class="footer-redes">
+      <a href="https://wa.me/573212916125" target="_blank"><img src="imagenes/whatsapp (3).png" alt="WhatsApp"></a>
+      <a href="##instagram" target="_blank"><img src="imagenes/instagram (2).png" alt="Instagram"></a>
+      <a href="##facebook" target="_blank"><img src="imagenes/facebook (1).png" alt="Facebook"></a>
+    </div>
+    <p>© 2025 Dunki Gatos | Todos los derechos reservados</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: f0e27d;
+  color: #333;
+}
+
+/* ---------------- HEADER ---------------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 3rem;
+  background-color: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+}
+
+.header nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.header nav a {
+  margin-left: 2rem;
+  color: #333 ;
+  text-decoration: none;
+  font-weight: regular;
+  transition: color 0.3s;
+}
+
+.header nav a img.carrito {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.header nav a:hover {
+  color: #706a1e;
+}
+
+/* Botones de cantidad */
+.item-carrito {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.item-carrito .cantidad {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.item-carrito .cantidad button {
+  background: #ff5722;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.item-carrito .cantidad button:hover {
+  background: #e64a19;
+}
+
+.btn-agregar{
+  font-weight: bold;
+  text-align: center;
+  background: #da2651;
+  color: #ffffff;
+  border: 0.5px solid #da2651;
+  border-radius: 8px;
+  margin: 8px auto;
+  padding: 2px 2;
+}
+
+.btn-agregar:hover{
+  background: #ffffff;
+  color: #000000;
+}
+.cantidad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f68b1e; 
+  border-radius: 20px;
+  padding: 0.3rem 1rem;
+  margin-top: 0.5rem;
+  color: white;
+  font-weight: bold;
+  gap: 1rem;  
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cantidad button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.cantidad button:hover {
+  background-color: #e67300;
+}
+
+.cantidad span {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.footer {
+  background-color: #1c1c1c; 
+  text-align: center;
+  padding: 10px 0;  
+} 
+
+.footer-logo {
+  max-width: 120px;  
+  margin-bottom: 5px;
+}
+
+.footer-redes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;  
+  margin: 5px 0; 
+}
+
+.footer-redes a img {
+  width: 25px; 
+  height: 25px;
+}
+
+.footer p {
+  font-size: 12px;  
+  margin: 5px 0 0;
+}
