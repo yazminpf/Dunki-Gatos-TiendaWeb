@@ -103,6 +103,14 @@ if (document.querySelector('.carrito-items')) {
       });
     });
   }
+   renderCarrito();
+}
+ // --- Menú hamburguesa ---
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
 
-  renderCarrito();
+    if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          nav.classList.toggle('nav-activo');
+        });
 }
